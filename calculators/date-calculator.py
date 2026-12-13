@@ -4,7 +4,7 @@
 # DATE NUMEROLOGY CALCULATOR
 #
 # Combines three calculation modes behind one arrow-key menu:
-#   • Date Calculator   -- single date, results printed to the terminal
+#   • Day Calculator   -- single date, results printed to the terminal
 #   • Month Calculator  -- every day in a chosen month, printed to the terminal
 #   • Year Calculator   -- every day in a chosen year, printed to the terminal,
 #     saved to ~/calendar-numerology-<year>.txt, AND plotted as an
@@ -1579,12 +1579,12 @@ def _build_year_graph(year, dates, values):
 # =============================================================================
 
 def main():
-    options = ["Date Calculator", "Month Calculator", "Year Calculator", "Quit"]
+    options = ["Day Calculator", "Month Calculator", "Year Calculator", "Quit"]
     choice = run_menu("Date Numerology Calculator", options)
 
     os.system("clear")
 
-    if choice == "Date Calculator":
+    if choice == "Day Calculator":
         run_date_mode()
     elif choice == "Month Calculator":
         run_month_mode()

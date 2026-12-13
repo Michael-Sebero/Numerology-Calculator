@@ -2,7 +2,7 @@
 
 **Date Calculator** analyzes any calendar date with five numerological methods — one from modern Pythagorean numerology and four from Hebrew gematria — plus a synthesis that combines the Greek and Hebrew readings. It has three modes, chosen from an arrow-key menu:
 
-* **Date Calculator** — one date, printed to the terminal
+* **Day Calculator** — one date, printed to the terminal
 * **Month Calculator** — every day of a month (enter `MM-YYYY` or `MM/YYYY`)
 * **Year Calculator** — every day of a year (enter `YYYY`), printed to the terminal and saved to `~/calendar-numerology-<year>.txt`. If `plotly` is installed it also saves an interactive, zoomable graph of the daily synthesis number to `~/calendar-numerology-<year>-graph.html`, with peak days (9) starred and low days (1) crossed.
 
